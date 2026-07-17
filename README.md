@@ -2,7 +2,7 @@
 
 ## 📌 Dashboard Preview
 
-!Dashboard Image.png
+Dashboard Image.png
 
 ## 📖 Project Overview
 
